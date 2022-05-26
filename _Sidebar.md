@@ -1,1 +1,6 @@
-https://github.com/tmdqls2257/blog/wiki
+- [홈](https://github.com/tmdqls2257/blog/wiki)
+- 팀
+  - [Stack](https://github.com/tmdqls2257/blog/wiki/Stack)
+- 기획
+  - [Requirements](https://github.com/tmdqls2257/blog/wiki/Requirements)
+  - [Wireframe](https://github.com/tmdqls2257/blog/wiki/Wireframe)
