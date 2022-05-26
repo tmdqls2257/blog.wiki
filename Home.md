@@ -1,5 +1,2 @@
-- [홈](https://github.com/tmdqls2257/blog/wiki/_new)
-- 팀
-  - [Stack](https://github.com/codestates/blog/wiki/Stack)
-- 기획
-  - [Wireframe](https://github.com/codestates/blog/wiki/Wireframe)
+# 기획 의도
+기존의 블로그 보다 훨씬 더 커스텀한 블로그를 제작하여 사용하고 싶기 때문에
